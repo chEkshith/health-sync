@@ -180,7 +180,7 @@ git init
 git add .
 git commit -m "Initial commit: health-sync ADK agent"
 git branch -M main
-git remote add origin https://github.com/<your-username>/health-sync.git
+git remote add origin https://github.com/chEkshith/health-sync.git
 git push -u origin main
 ```
 
