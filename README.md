@@ -54,7 +54,7 @@
 
 ## Prerequisites
 
-| Tool | Version | Install |
+| Tool | Version | Install Link |
 |------|---------|---------|
 | Python | 3.11 – 3.13 | [python.org](https://python.org) |
 | uv | Any | `pip install uv` or [docs.astral.sh/uv](https://docs.astral.sh/uv/getting-started/installation/) |
